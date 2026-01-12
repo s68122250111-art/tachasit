@@ -1,0 +1,18 @@
+public class TestStudentMain {
+
+    public static void main(String[] args) {
+
+        
+        Student[] students = new Student[3];
+
+     
+        students[0] = new Student("68122250121", "นิติ", "วิทยาการคอมพิวเตอร์", 3.45);
+        students[1] = new Student("68122250111", "ไตรมิตร", "เทคโนโลยีสารสนเทศ", 3.80);
+        students[2] = new Student("68122250101", "อเนก", "วิศวกรรมซอฟต์แวร์", 3.20);
+
+  
+        for (int i = 0; i < students.length; i++) {
+            students[i].displayInfo();
+        }
+    }
+}
